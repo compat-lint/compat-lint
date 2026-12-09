@@ -82,7 +82,7 @@
     "benchmark": "^2.1.4",
     "browserslist-config-erb": "^0.0.3",
     "electron": "^45.x.x",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-eslint-plugin": "^7.3.2",
     "eslint-plugin-prettier": "^5.5.7",
