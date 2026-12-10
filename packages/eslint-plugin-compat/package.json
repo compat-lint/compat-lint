@@ -65,7 +65,7 @@
   "dependencies": {
     "@compat-lint/ast-metadata-inferer": "workspace:^",
     "browserslist": "^4.29.6",
-    "caniuse-lite": "^1.0.30001823",
+    "caniuse-lite": "^1.0.30001830",
     "globals": "^17.15.0",
     "lodash.memoize": "^4.1.2",
     "semver": "^7.8.6"
