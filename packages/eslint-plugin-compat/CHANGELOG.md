@@ -1,5 +1,15 @@
 # @compat-lint/eslint-plugin-compat
 
+## 8.1.5
+
+### Patch Changes
+
+- Update `browserslist` from 4.29.5 to 4.29.6
+- Update `caniuse-lite` from 1.0.30001823 to 1.0.30001830
+- Update `globals` from 17.14.0 to 17.15.0
+- Updated dependencies
+  - @compat-lint/ast-metadata-inferer@8.1.5
+
 ## 8.1.4
 
 ### Patch Changes
